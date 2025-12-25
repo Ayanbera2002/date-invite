@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date.exe 💘</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Comic Sans MS', cursive;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      font-size: 26px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.2s;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #adb5bd;
+      position: absolute;
+    }
+
+    .doodles {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>
+      Hey you 👀💗 <br>
+      Wanna go on a date with me?
+    </h1>
+
+    <div class="doodles">
+      ✨☁️💘🌸🦋✨
+    </div>
+
+    <button id="yes" onclick="yesClicked()">YES 😌💞</button>
+    <button id="no">No 🙄</button>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+    });
+
+    function yesClicked() {
+      document.body.innerHTML = `
+        <h1 style="color:white; text-align:center;">
+          LET’S GOOO 😤💘 <br><br>
+          Date confirmed 🗓️✨ <br>
+          You + Me + Vibes = 💯 <br><br>
+          🥺👉👈
+        </h1>
+      `;
+    }
+  </script>
+
+</body>
+</html>
